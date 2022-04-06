@@ -8,4 +8,4 @@
 
 ### [Burndown chart](https://github.com/MasterXander/Studieteknik/projects/3?add_cards_query=is%3Aopen)
 
-### [Projects]()
+### [Planlægning af projekter](https://github.com/MasterXander/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
