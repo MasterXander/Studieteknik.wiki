@@ -10,4 +10,4 @@
 
 ### [Planlægning af projekter](https://github.com/MasterXander/Studieteknik/wiki/Planl%C3%A6gning-af-projekter)
 
-### UML_UserCase_Wireframe: [Se UML_UserCase_Wireframe](https://github.com/MasterXander/Studieteknik/wiki/UML_UserCase_Wireframe)
+### UML_UserCase_Wireframe_Mockup: [UML_UserCase_Wireframe_Mockup](https://github.com/MasterXander/Studieteknik/wiki/UML_UserCase_Wireframe)
